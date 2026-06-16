@@ -1,8 +1,8 @@
 <div align="center">
 
-### `AI/ML Engineer · Data Systems · NLP & Deep Learning`
+### `AI/ML Engineer · Data Systems · Big-data`
 
-*Building things that think, process, and scale*
+*I enjoy solving problems using code*
 
 <br/>
 
@@ -29,10 +29,9 @@ class DisaBandhu:
     currently  = "AI Intern @ Lancesoft — building RAG systems and scalable data pipelines under the CIO"
     learning   = ["LLM Engineering", "Vector Retrieval", "Advanced ML Systems", "Distributed Data Pipelines"]
     open_to    = "AI/ML engineering, data pipelines, or anything that sits at the intersection of NLP and scale"
-    fun_fact   = "Achieved 93.28% consistency across original vs paraphrased inputs — because if the model breaks on a reworded sentence, it never really worked"
 
     def builds(self):
-        return "Systems where the intelligence lives in the pipeline — not just the model call"
+        return "Hard problems live in the backend - AI can make pretty UI lol"
 ```
 
 ---
